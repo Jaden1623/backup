@@ -1,0 +1,73 @@
+{
+    "order": [
+        {
+            "name": "Strawberry Matcha Latte",
+            "price": 160,
+            "qty": 3
+        },
+        {
+            "name": "Matcha Latte",
+            "price": 145,
+            "qty": 1
+        },
+        {
+            "name": "Blueberry Matcha Latte",
+            "price": 170,
+            "qty": 1
+        }
+    ],
+    "total": 795,
+    "payment": "cash",
+    "timestamp": "2025-11-19 04:13:19",
+    "0": {
+        "order": [
+            {
+                "name": "Americano",
+                "price": 110,
+                "qty": 1
+            }
+        ],
+        "total": 110,
+        "payment": "cash",
+        "timestamp": "2025-11-19 04:54:03"
+    },
+    "1": {
+        "order": [
+            {
+                "name": "Cafe Latte",
+                "price": 120,
+                "qty": 2
+            },
+            {
+                "name": "Caramel Macchiato",
+                "price": 135,
+                "qty": 1
+            },
+            {
+                "name": "Iced Mocha",
+                "price": 125,
+                "qty": 1
+            },
+            {
+                "name": "White Chocolate Mocha",
+                "price": 135,
+                "qty": 2
+            }
+        ],
+        "total": 770,
+        "payment": "cash",
+        "timestamp": "2025-11-19 04:54:09"
+    },
+    "2": {
+        "order": [
+            {
+                "name": "Toasted Marshmallow Latte",
+                "price": 135,
+                "qty": 1
+            }
+        ],
+        "total": 135,
+        "payment": "cash",
+        "timestamp": "2025-11-19 05:19:58"
+    }
+}
